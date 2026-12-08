@@ -44,7 +44,7 @@
 
 | Project | Description | Tech Stack | Link |
 |---|---|---|---|
-| **🩸 BloodLife — Blood Bank Management System** | Integrated portal for voluntary donors, hospitals, and blood bank admins featuring real-time stock tracking across 8 blood groups, emergency requests, and automated inventory deduction. | PHP 8.x, MySQL, Bootstrap 5, JS | [View Repo](https://github.com/yashgokani058-collab/BloodBankManagement) |
+| **🩸 BloodLife — Blood Bank Management System** | Integrated portal for voluntary donors, hospitals, and blood bank admins featuring real-time stock tracking across 8 blood groups, emergency requests, and automated inventory deduction. | PHP 8.x, MySQL, Bootstrap 5, JS | 🔒 Private (Permission Required) |
 
 ---
 
