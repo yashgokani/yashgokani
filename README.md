@@ -7,8 +7,8 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-yashgokani058--collab-181717?style=for-the-badge&logo=github)](https://github.com/yashgokani058-collab)
-[![Profile Views](https://komarev.com/ghpvc/?username=yashgokani058-collab&color=e63946&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/yashgokani058-collab)
+[![GitHub](https://img.shields.io/badge/GitHub-yashgokani-181717?style=for-the-badge&logo=github)](https://github.com/yashgokani)
+[![Profile Views](https://komarev.com/ghpvc/?username=yashgokani&color=e63946&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/yashgokani)
 
 </div>
 
@@ -17,7 +17,7 @@
 ### 🧑‍💻 About Me
 
 - 👋 Hey there! I'm **Yash Gokani**, a web developer focused on building clean, functional, and database-driven web applications.
-- 🩸 Recently built **[BloodLife (Blood Bank Management System)](https://github.com/yashgokani058-collab/BloodBankManagement)** — a multi-role portal connecting donors, hospitals, and administrators.
+- 🩸 Recently built **BloodLife (Blood Bank Management System)** — a multi-role private portal connecting donors, hospitals, and administrators.
 - 🌱 Continuously expanding my skills in full-stack development, database design, and responsive UI engineering.
 - ⚡ Fun fact: Clean architecture and well-documented code make every project a joy to maintain.
 
@@ -42,7 +42,7 @@
 
 ### 🚀 Featured Project
 
-| Project | Description | Tech Stack | Link |
+| Project | Description | Tech Stack | Access |
 |---|---|---|---|
 | **🩸 BloodLife — Blood Bank Management System** | Integrated portal for voluntary donors, hospitals, and blood bank admins featuring real-time stock tracking across 8 blood groups, emergency requests, and automated inventory deduction. | PHP 8.x, MySQL, Bootstrap 5, JS | 🔒 Private (Permission Required) |
 
@@ -51,16 +51,16 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yashgokani058-collab&show_icons=true&theme=tokyonight&hide_border=true" alt="Yash Gokani's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashgokani058-collab&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yashgokani&show_icons=true&theme=tokyonight&hide_border=true" alt="Yash Gokani's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashgokani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=yashgokani058-collab&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=yashgokani&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
 <div align="center">
-  <i>Thanks for visiting my profile! Feel free to explore my repositories and star what you find helpful ⭐</i>
+  <i>Thanks for visiting my profile! Feel free to explore my work ⭐</i>
 </div>
